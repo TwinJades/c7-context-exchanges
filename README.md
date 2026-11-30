@@ -1,14 +1,16 @@
 # Context-dependent exchanges in a seven-cycle zero-error code
 
-**[English research note (PDF)](en.pdf)** · [中文论文 (PDF)](zh.pdf) · [中文首页](README.zh-CN.md)
+**[English paper (PDF)](en.pdf)** · [中文论文 (PDF)](zh.pdf) · [中文首页](README.zh-CN.md)
 
 Seven channel symbols are arranged in a ring; neighboring symbols may be confused. How many different messages can be transmitted with *zero* chance of confusion? The exact asymptotic capacity of the seven-cycle is not known. This repository gives a small, exact improvement to a published computational lower bound, **not an exact solution**.
 
-**Bound:** Θ(C₇) > **3.2588405908346459**. We modify [E. Inan's 700-dimensional certificate](https://doi.org/10.5281/zenodo.24517880) without increasing the block length. Its rate was 3.2588405876641976…; the gain is about **3.17 × 10⁻⁹**. The five-letter record of 367 messages is unchanged. This AI-assisted computational note has not been peer reviewed.
+**Bound:** Θ(C₇) > **3.2588405908346459**. We modify [E. Inan's 700-dimensional certificate](https://doi.org/10.5281/zenodo.24517880) without increasing the block length. Its rate was 3.2588405876641976…; the gain is about **3.17 × 10⁻⁹**. The five-letter code of 367 messages is unchanged. This AI-assisted research preprint has not been peer reviewed.
 
 ### Why it improves
 
 Instead of changing the number of words in an auxiliary codebook, we change **which** five-symbol words are used, depending on the other blocks. This leaves more messages distinguishable from a specified reference set. In a 15-symbol example, seven local substitutions increase the avoidance count by 896 with no change in codebook size. The same idea applies inside larger codebooks, where the gain must be propagated through the recursion rather than assumed.
+
+For the proof, start with **Theorem 1**. Sections 2–3 establish when an exchange is legal and how to count its gain; §4 works through the 15-symbol example; §5 derives the 700-symbol result. Appendix A gives the full integer and terminal word lists. The English and Chinese editions use the same numbering.
 
 ### Verify locally
 
